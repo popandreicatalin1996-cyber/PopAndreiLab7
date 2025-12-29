@@ -7,7 +7,7 @@ public partial class ListPage : ContentPage
 {
 	public ListPage()
 	{
-		InitializeComponent(); // This requires ListPa
+		InitializeComponent(); 
 	}
     async void OnSaveButtonClicked(object sender, EventArgs e)
     {
