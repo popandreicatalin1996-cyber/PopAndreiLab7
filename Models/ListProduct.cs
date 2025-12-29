@@ -13,5 +13,4 @@ namespace PopAndreiLab7.Models
 
         public int ProductID { get; set; }
     }
-
 }

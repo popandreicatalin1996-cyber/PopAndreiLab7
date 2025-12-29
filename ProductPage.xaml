@@ -3,7 +3,6 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="PopAndreiLab7.ProductPage"
              Title="ProductPage">
-
     <ContentPage.Content>
         <StackLayout Margin="20">
             <Editor Placeholder="Enter product name"

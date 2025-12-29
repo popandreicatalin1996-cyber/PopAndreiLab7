@@ -1,4 +1,8 @@
-﻿using PopAndreiLab7.Data; 
+﻿using PopAndreiLab7.Data;
+using Microsoft.Maui.Controls;
+using System;
+using System.IO;
+
 namespace PopAndreiLab7
 {
     public partial class App : Application
@@ -10,12 +14,13 @@ namespace PopAndreiLab7
             {
                 if (database == null)
                 {
-                    database = new
-                    ShoppingListDatabase(Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "ShoppingList.db3"));
+                    database = new ShoppingListDatabase(
+                        Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "ShoppingList.db3"));
                 }
                 return database;
             }
         }
+
         public App()
         {
             InitializeComponent();
